@@ -1,0 +1,240 @@
+<svg width="480" height="210" xmlns="http://www.w3.org/2000/svg">
+<style>
+svg {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 20px;
+  line-height: 21px;
+}
+
+#background {
+  width: 100%;
+  height: 100%;
+  fill: #00000000;
+  rx: 6px;
+  ry: 6px;
+}
+
+foreignObject {
+  width: calc(100% - 10px - 32px);
+  height: calc(100% - 10px - 24px);
+}
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 0.75em;
+  line-height: 24px;
+  font-size: 25px;
+  font-weight: 600;
+  color: #89b4c1;
+  fill: #89b4c1;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+li {
+  display: inline-flex;
+  font-size: 16px;
+  margin-right: 2ch;
+  align-items: center;
+  flex-wrap: nowrap;
+  transform: translateX(-500%);
+  animation-duration: 1s;
+  animation-name: slideIn;
+  animation-function: ease-in-out;
+  animation-fill-mode: forwards;
+}
+
+@keyframes slideIn {
+  to {
+    transform: translateX(0);
+  }
+}
+
+div.ellipsis {
+  height: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.octicon {
+  fill: #89b4c1;
+  margin-right: 0.5ch;
+  vertical-align: top;
+}
+
+.progress {
+  display: flex;
+  height: 8px;
+  overflow: hidden;
+  background-color: #00000000;
+  border-radius: 6px;
+  outline: 1px solid transparent;
+  margin-bottom: 1em;
+}
+
+.lang {
+  font-weight: 600;
+  margin-right: 4px;
+  color: rgb(135, 135, 135);
+}
+
+.percent {
+  color: rgb(150,150,150)
+}
+</style>
+<g>
+<rect x="5" y="5" id="background" />
+<g>
+<foreignObject x="21" y="17" width="318" height="176">
+<div xmlns="http://www.w3.org/1999/xhtml" class="ellipsis">
+
+<h2>Most Used Languages</h2>
+
+<div>
+<span class="progress">
+<span style="background-color: #5191c7;width: 44.337%;margin-right: 0.905%;opacity: 0.85;" class="progress-item"></span><span style="background-color: #4788d1;width: 20.371%;margin-right: 0.416%;opacity: 0.85;" class="progress-item"></span><span style="background-color: #e8d962;width: 12.748%;margin-right: 0.260%;opacity: 0.85;" class="progress-item"></span><span style="background-color: #e25836;width: 8.717%;margin-right: 0.178%;opacity: 0.85;" class="progress-item"></span><span style="background-color: #89df51;width: 4.439%;margin-right: 0.091%;opacity: 0.85;" class="progress-item"></span><span style="background-color: #8c52c5;width: 3.320%;margin-right: 0.068%;opacity: 0.85;" class="progress-item"></span><span style="background-color: #dc566d;width: 1.942%;margin-right: 0.040%;opacity: 0.85;" class="progress-item"></span><span style="background-color: #367de2;width: 1.021%;margin-right: 0.021%;opacity: 0.85;" class="progress-item"></span><span style="background-color: #c55252;width: 0.552%;margin-right: 0.011%;opacity: 0.85;" class="progress-item"></span><span style="background-color: #5293c5;width: 0.319%;margin-right: 0.007%;opacity: 0.85;" class="progress-item"></span><span style="background-color: #e29b36;width: 0.102%;margin-right: 0.002%;opacity: 0.85;" class="progress-item"></span><span style="background-color: #36c0e2;width: 0.091%;margin-right: 0.002%;opacity: 0.85;" class="progress-item"></span><span style="background-color: #a5d6ff;width: 0.036%;margin-right: 0.001%;opacity: 0.85;" class="progress-item"></span><span style="background-color: #4773d1;width: 0.004%;margin-right: 0.000%;opacity: 0.85;" class="progress-item"></span>
+</span>
+</div>
+
+<ul>
+
+<div class="lang-row" style="display: flex; gap: 16px; margin-bottom: 6px;">
+  <div class="lang-item" style="display: flex; align-items: center; gap: 7px; flex: 1; white-space: nowrap; font-size: 15.5px; animation-delay: 0ms;">
+    <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#5191c7; opacity: 0.9; flex-shrink: 0;"
+      viewBox="0 0 16 16" version="1.1" width="16" height="16">
+      <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
+    </svg>
+    <span class="lang">Python</span>
+    <span class="percent">(45.24%)</span>
+  </div>
+  <div class="lang-item" style="display: flex; align-items: center; gap: 7px; flex: 1; white-space: nowrap; font-size: 15.5px; animation-delay: 150ms;">
+    <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#4788d1; opacity: 0.9; flex-shrink: 0;"
+      viewBox="0 0 16 16" version="1.1" width="16" height="16">
+      <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
+    </svg>
+    <span class="lang">TypeScript</span>
+    <span class="percent">(20.79%)</span>
+  </div>
+</div>
+<div class="lang-row" style="display: flex; gap: 16px; margin-bottom: 6px;">
+  <div class="lang-item" style="display: flex; align-items: center; gap: 7px; flex: 1; white-space: nowrap; font-size: 15.5px; animation-delay: 300ms;">
+    <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#e8d962; opacity: 0.9; flex-shrink: 0;"
+      viewBox="0 0 16 16" version="1.1" width="16" height="16">
+      <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
+    </svg>
+    <span class="lang">JavaScript</span>
+    <span class="percent">(13.01%)</span>
+  </div>
+  <div class="lang-item" style="display: flex; align-items: center; gap: 7px; flex: 1; white-space: nowrap; font-size: 15.5px; animation-delay: 450ms;">
+    <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#e25836; opacity: 0.9; flex-shrink: 0;"
+      viewBox="0 0 16 16" version="1.1" width="16" height="16">
+      <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
+    </svg>
+    <span class="lang">HTML</span>
+    <span class="percent">(8.89%)</span>
+  </div>
+</div>
+<div class="lang-row" style="display: flex; gap: 16px; margin-bottom: 6px;">
+  <div class="lang-item" style="display: flex; align-items: center; gap: 7px; flex: 1; white-space: nowrap; font-size: 15.5px; animation-delay: 600ms;">
+    <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#89df51; opacity: 0.9; flex-shrink: 0;"
+      viewBox="0 0 16 16" version="1.1" width="16" height="16">
+      <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
+    </svg>
+    <span class="lang">Shell</span>
+    <span class="percent">(4.53%)</span>
+  </div>
+  <div class="lang-item" style="display: flex; align-items: center; gap: 7px; flex: 1; white-space: nowrap; font-size: 15.5px; animation-delay: 750ms;">
+    <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#8c52c5; opacity: 0.9; flex-shrink: 0;"
+      viewBox="0 0 16 16" version="1.1" width="16" height="16">
+      <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
+    </svg>
+    <span class="lang">CSS</span>
+    <span class="percent">(3.39%)</span>
+  </div>
+</div>
+<div class="lang-row" style="display: flex; gap: 16px; margin-bottom: 6px;">
+  <div class="lang-item" style="display: flex; align-items: center; gap: 7px; flex: 1; white-space: nowrap; font-size: 15.5px; animation-delay: 900ms;">
+    <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#dc566d; opacity: 0.9; flex-shrink: 0;"
+      viewBox="0 0 16 16" version="1.1" width="16" height="16">
+      <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
+    </svg>
+    <span class="lang">Standard ML</span>
+    <span class="percent">(1.98%)</span>
+  </div>
+  <div class="lang-item" style="display: flex; align-items: center; gap: 7px; flex: 1; white-space: nowrap; font-size: 15.5px; animation-delay: 1050ms;">
+    <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#367de2; opacity: 0.9; flex-shrink: 0;"
+      viewBox="0 0 16 16" version="1.1" width="16" height="16">
+      <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
+    </svg>
+    <span class="lang">PowerShell</span>
+    <span class="percent">(1.04%)</span>
+  </div>
+</div>
+<div class="lang-row" style="display: flex; gap: 16px; margin-bottom: 6px;">
+  <div class="lang-item" style="display: flex; align-items: center; gap: 7px; flex: 1; white-space: nowrap; font-size: 15.5px; animation-delay: 1200ms;">
+    <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#c55252; opacity: 0.9; flex-shrink: 0;"
+      viewBox="0 0 16 16" version="1.1" width="16" height="16">
+      <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
+    </svg>
+    <span class="lang">C</span>
+    <span class="percent">(0.56%)</span>
+  </div>
+  <div class="lang-item" style="display: flex; align-items: center; gap: 7px; flex: 1; white-space: nowrap; font-size: 15.5px; animation-delay: 1350ms;">
+    <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#5293c5; opacity: 0.9; flex-shrink: 0;"
+      viewBox="0 0 16 16" version="1.1" width="16" height="16">
+      <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
+    </svg>
+    <span class="lang">PLpgSQL</span>
+    <span class="percent">(0.33%)</span>
+  </div>
+</div>
+<div class="lang-row" style="display: flex; gap: 16px; margin-bottom: 6px;">
+  <div class="lang-item" style="display: flex; align-items: center; gap: 7px; flex: 1; white-space: nowrap; font-size: 15.5px; animation-delay: 1500ms;">
+    <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#e29b36; opacity: 0.9; flex-shrink: 0;"
+      viewBox="0 0 16 16" version="1.1" width="16" height="16">
+      <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
+    </svg>
+    <span class="lang">Java</span>
+    <span class="percent">(0.10%)</span>
+  </div>
+  <div class="lang-item" style="display: flex; align-items: center; gap: 7px; flex: 1; white-space: nowrap; font-size: 15.5px; animation-delay: 1650ms;">
+    <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#36c0e2; opacity: 0.9; flex-shrink: 0;"
+      viewBox="0 0 16 16" version="1.1" width="16" height="16">
+      <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
+    </svg>
+    <span class="lang">Go</span>
+    <span class="percent">(0.09%)</span>
+  </div>
+</div>
+<div class="lang-row" style="display: flex; gap: 16px; margin-bottom: 6px;">
+  <div class="lang-item" style="display: flex; align-items: center; gap: 7px; flex: 1; white-space: nowrap; font-size: 15.5px; animation-delay: 1800ms;">
+    <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#a5d6ff; opacity: 0.9; flex-shrink: 0;"
+      viewBox="0 0 16 16" version="1.1" width="16" height="16">
+      <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
+    </svg>
+    <span class="lang">Tape</span>
+    <span class="percent">(0.04%)</span>
+  </div>
+  <div class="lang-item" style="display: flex; align-items: center; gap: 7px; flex: 1; white-space: nowrap; font-size: 15.5px; animation-delay: 1950ms;">
+    <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#4773d1; opacity: 0.9; flex-shrink: 0;"
+      viewBox="0 0 16 16" version="1.1" width="16" height="16">
+      <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
+    </svg>
+    <span class="lang">Inno Setup</span>
+    <span class="percent">(0.00%)</span>
+  </div>
+</div>
+
+
+</ul>
+
+</div>
+</foreignObject>
+</g>
+</g>
+</svg>
